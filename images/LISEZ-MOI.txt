@@ -1,0 +1,16 @@
+BRH Rénove Pro 54 - Site Vitrine
+=================================
+
+1. Déposez vos photos dans le dossier `images/` en utilisant les noms suivants :
+   - hero.jpg (photo d'accueil en format paysage)
+   - chantier-1.jpg
+   - chantier-2.jpg
+   - chantier-3.jpg
+   - chantier-4.jpg
+
+2. Ouvrez `index.html` dans un éditeur de texte pour remplacer :
+   - Le numéro de téléphone (06 00 00 00 00)
+   - L'adresse email (contact@brh-renove-pro54.fr)
+   - Le numéro SIRET en bas de page
+
+3. Double-cliquez sur `index.html` pour visualiser le site dans votre navigateur.

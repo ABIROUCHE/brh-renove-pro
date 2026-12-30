@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRH Rénove Pro 54 - 20 ans d’expérience en rénovation (54)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Icônes (optionnel, via Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- En-tête & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">BRH <span>Rénove Pro 54</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="navMenu">
+                <a href="#services">Services</a>
+                <a href="#realisations">Réalisations</a>
+                <a href="#contact" class="btn-nav">Devis gratuit</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Section Accueil (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <p style="display:inline-block;background:#fff;color:#7c2b1a;font-weight:700;font-size:1.25rem;padding:.3rem .9rem;border-radius:3px;margin-bottom:1rem">20 ans d’expérience</p>
+            <h1>Votre artisan de confiance pour tous vos travaux de rénovation</h1>
+            <p>Intérieur, salle de bain, peinture, sols et aménagements en Meurthe-et-Moselle (54). Un travail soigné et des finitions impeccables.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-primary">Demander un devis gratuit</a>
+                <a href="tel:0600000000" class="hero-call">06 00 00 00 00</a>
+            </div>
+        </div>
+        <div class="hero-photo" aria-hidden="true"></div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Nos domaines d'intervention</h2>
+            <p class="subtitle">Des prestations sur mesure pour moderniser votre habitat.</p>
+            <div class="grid-services">
+                <div class="card">
+                    <i class="fas fa-layer-group"></i>
+                    <h3>Carrelage et sols</h3>
+                    <p>Pose de parquet massif, stratifié, PVC et carrelage grand format avec finitions soignées.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-paint-roller"></i>
+                    <h3>Peinture & Enduits</h3>
+                    <p>Préparation des murs, enduits de lissage, peinture intérieure et revêtements muraux.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-bath"></i>
+                    <h3>Salle de bain</h3>
+                    <p>Création et rénovation complète : douche à l'italienne, carrelage, faïence et plomberie.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Plâtrerie & Isolation</h3>
+                    <p>Pose de cloisons, faux plafonds, isolation thermique et acoustique de vos pièces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réalisations (Galerie Photos) -->
+    <section id="realisations" class="section bg-light">
+        <div class="container">
+            <h2>Nos réalisations récentes</h2>
+            <p class="subtitle">Cliquez sur une photo pour l'agrandir.</p>
+            <div class="grid-gallery">
+                <figure class="gallery-item">
+                    <img src="images/chantier-1.jpg" alt="Rénovation salle de bain moderne">
+                    <figcaption>Rénovation complète de salle de bain - Nancy</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/chantier-2.jpg" alt="Peinture et pose de parquet">
+                    <figcaption>Peinture intérieure et parquet chêne - Laxou</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/chantier-3.jpg" alt="Rénovation cuisine ouverte">
+                    <figcaption>Aménagement cuisine & crédence - Vandœuvre-lès-Nancy</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/chantier-4.jpg" alt="Travaux d'isolation et placo">
+                    <figcaption>Isolation des combles et cloisons - Villers-lès-Nancy</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modale Lightbox pour agrandir les photos -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img id="lightboxImg" src="" alt="Agrandissement photo">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact & Devis gratuit</h2>
+            <p class="subtitle">Un projet de rénovation ? Contactez-nous pour une étude personnalisée.</p>
+            <div class="contact-wrapper">
+                <!-- Coordonnées -->
+                <div class="contact-info">
+                    <h3>BRH Rénove Pro 54</h3>
+                    <p><i class="fas fa-phone"></i> <a href="tel:0600000000">06 00 00 00 00</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:contact@brh-renove-pro54.fr">contact@brh-renove-pro54.fr</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Meurthe-et-Moselle (54) – Nancy et environs</p>
+                    <p><i class="fas fa-clock"></i> Lun - Ven : 8h00 – 18h30 | Sam : sur rendez-vous</p>
+                </div>
+
+                <!-- Formulaire -->
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="votre@email.fr">
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="06 XX XX XX XX">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Description de votre projet</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Décrivez vos travaux..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer ma demande</button>
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>BRH Rénove Pro 54</strong> – Tous droits réservés | Artisan rénovation (54) | SIRET : XXX XXX XXX XXXXX</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

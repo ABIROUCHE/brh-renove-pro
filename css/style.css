@@ -1,0 +1,96 @@
+/* Identité : rouge brique + blanc, motif carrelage */
+:root{
+  color-scheme:light;
+  --brick:#9e3b26; --brick-dark:#7c2b1a; --accent:#9e3b26;
+  --bg:#ffffff; --tint:#f1f3f2; --ink:#1f2628; --muted:#566164; --line:#d5dbda;
+  --title:"Bricolage Grotesque",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--accent:#e58a70;--bg:#171b1d;--tint:#202628;--ink:#eef1f0;--muted:#aab4b6;--line:#343d40}
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{font-family:"Figtree",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:1.05rem}
+.container{width:90%;max-width:1120px;margin:0 auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100}
+.nav-container{display:flex;justify-content:space-between;align-items:center;height:74px}
+.logo{font:800 1.35rem var(--title);color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;align-items:center;gap:2rem}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+nav .btn-nav,nav .btn-nav:hover{background:var(--brick);color:#fff;padding:.55rem 1.2rem;border-radius:3px}
+.menu-toggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink);cursor:pointer}
+
+/* Accueil : texte sur brique, photo (ou mur carrelé) à droite */
+.hero{background:var(--brick);color:#fff;display:grid;grid-template-columns:1.1fr .9fr;min-height:380px}
+.hero-content{align-self:center;padding:2.2rem 2.5rem 2.2rem max(5vw,calc((100vw - 1120px)/2))}
+.hero h1{font:800 clamp(1.7rem,2.9vw,2.4rem)/1.15 var(--title);letter-spacing:-.02em;margin-bottom:.8rem}
+.hero p{max-width:32rem;margin-bottom:1.4rem;color:#fbe9e4}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center}
+.hero .btn-primary{background:#fff;color:var(--brick-dark)}
+.hero-call{color:#fff;font-weight:700}
+.hero-photo{
+  background:url(../images/hero.jpg) center/cover,
+    repeating-linear-gradient(0deg,#fff 0 5px,transparent 5px 112px),
+    repeating-linear-gradient(90deg,#fff 0 5px,transparent 5px 112px),
+    #c9d3d1;
+}
+
+.btn-primary{display:inline-block;background:var(--brick);color:#fff;padding:.9rem 1.7rem;border:0;border-radius:3px;font:700 1rem "Figtree",sans-serif;text-decoration:none;cursor:pointer}
+.btn-primary:hover{filter:brightness(.93)}
+
+.section{padding:5.5rem 0}
+.bg-light{background:var(--tint)}
+h2{font:800 clamp(1.8rem,3vw,2.4rem)/1.15 var(--title);letter-spacing:-.01em}
+.subtitle{color:var(--muted);margin:.5rem 0 2.8rem}
+
+/* Services : carreaux séparés par des joints */
+.grid-services{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--line);border:4px solid var(--line)}
+.card{background:var(--bg);padding:2.2rem 1.5rem}
+.card i{font-size:1.9rem;color:var(--accent);margin-bottom:2.2rem}
+.card h3{font:700 1.2rem var(--title);margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.98rem}
+
+.grid-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem}
+.gallery-item{cursor:pointer}
+.gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--line);border-radius:3px}
+.gallery-item:hover img{filter:brightness(.92)}
+.gallery-item figcaption{padding-top:.8rem;font-weight:600}
+
+.lightbox{display:none;position:fixed;inset:0;background:#000e;z-index:200;justify-content:center;align-items:center;flex-direction:column;padding:1rem}
+.lightbox.active{display:flex}
+.lightbox img{max-width:90%;max-height:80vh}
+.lightbox p{color:#fff;margin-top:1rem}
+.lightbox-close{position:absolute;top:20px;right:30px;color:#fff;font-size:2.5rem;cursor:pointer}
+
+.contact-wrapper{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start}
+.contact-info{background:var(--brick);color:#fff;padding:2.2rem;border-radius:3px}
+.contact-info h3{font:700 1.4rem var(--title);margin-bottom:1.5rem}
+.contact-info p{display:flex;gap:.8rem;align-items:baseline;margin-bottom:1.1rem;overflow-wrap:anywhere}
+.contact-info i{width:20px;flex:none}
+.contact-info a{color:#fff}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;font-weight:600;margin-bottom:.35rem}
+.form-group input,.form-group textarea{width:100%;padding:.8rem;border:1px solid var(--muted);border-radius:3px;font:inherit;background:var(--bg);color:var(--ink)}
+.form-group input:focus,.form-group textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.form-message{margin-top:1rem;font-weight:600}
+
+footer{background:#1f2628;color:#cfd6d7;padding:2rem 0;font-size:.9rem;text-align:center}
+
+@media (max-width:900px){
+  .grid-services{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav{display:none;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:var(--bg);padding:1.5rem;border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+  .hero{grid-template-columns:1fr}
+  .hero-content{padding:2rem 5%}
+  .hero-photo{min-height:170px}
+  .contact-wrapper,.grid-gallery{grid-template-columns:1fr}
+}
+@media (max-width:520px){.grid-services{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
